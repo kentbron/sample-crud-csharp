@@ -1,0 +1,10 @@
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\obj\Debug\SampleCrud.csproj.AssemblyReference.cache
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\obj\Debug\SampleCrud.Form1.resources
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\obj\Debug\SampleCrud.Properties.Resources.resources
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\obj\Debug\SampleCrud.csproj.GenerateResource.cache
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\obj\Debug\SampleCrud.csproj.CoreCompileInputs.cache
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\bin\Debug\SampleCrud.exe.config
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\bin\Debug\SampleCrud.exe
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\bin\Debug\SampleCrud.pdb
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\obj\Debug\SampleCrud.exe
+C:\Users\Keny\source\repos\SampleCrud\SampleCrud\obj\Debug\SampleCrud.pdb
